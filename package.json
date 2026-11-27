@@ -1,0 +1,33 @@
+{
+  "name": "ai-bot-taigatask",
+  "version": "1.0.0",
+  "description": "ИИ-агент в Telegram-чатах: читает переписку, предлагает задачи и брифы в TaigaTask (по API, с подтверждением)",
+  "main": "index.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "smoke": "node scripts/smoke.js",
+    "test:match": "node scripts/test-project-match.js",
+    "test:agent": "node scripts/test-agent.js",
+    "eval:triage": "node scripts/eval-triage-live.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "module-alias": "^2.2.3",
+    "moment": "^2.29.4",
+    "node-telegram-bot-api": "^0.66.0",
+    "openai": "^7.62.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "_moduleAliases": {
+    "@root": ".",
+    "@src": "src",
+    "@common": "src/common",
+    "@application": "src/application"
+  }
+}
